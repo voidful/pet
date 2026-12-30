@@ -52,6 +52,8 @@ This repository contains the code for [Exploiting Cloze Questions for Few-Shot T
     
 <sup>*Note*: To exactly reproduce the above results, make sure to use v1.1.0 (`--branch v1.1.0`).</sup>
 
+Select a task in the [examples](examples) and write down how each class maps to a label word. Check the rendered pattern for one input per class before generating pseudo-labels. See the [CLI](cli.py), [PET implementation](pet) and [dependencies](requirements.txt).
+
 ## 📑 Contents
 
 **[🔧 Setup](#-setup)**
